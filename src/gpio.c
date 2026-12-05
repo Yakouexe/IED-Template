@@ -1,4 +1,4 @@
-/*
+
 #include <stdlib.h>
 #include <stdio.h>
 #include <stdbool.h>
@@ -12,12 +12,12 @@
 #define GPIO_PIN_COUNT 4
 #define GPIO_DEBOUNCE_TICKS 3
 
-static const unsigned gpio_line_offsets[GPIO_PIN_COUNT] = { 0, 1, 2, 3 };
-static const char    *gpio_chip_name = "/dev/gpiochip0";
+static const unsigned gpio_line_offsets[GPIO_PIN_COUNT] = { 68, 110, 11, 12 };
+static const char    *gpio_chip_name = "/dev/gpiochip1";
 
 /*v2*/
 
-struct gpio_ctx
+struct gpio_ctx  
 {
     struct gpiod_chip         *chip;
     struct gpiod_line_request *request;
